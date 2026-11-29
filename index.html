@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e3000b" />
+    <meta
+      name="description"
+      content="Amor Fati — gothic fashion for loving your fate."
+    />
+    <title>Amor Fati — Love Thy Fate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">LOVE YOUR FATE. WEAR IT WITHOUT APOLOGY.</div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Amor Fati home"
+        >AMOR <span>FATI</span><small>LOVE THY FATE</small>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#manifesto">Our philosophy</a>
+        <a
+          href="https://www.instagram.com/amorfati.inc?fqnt=MTh3ZnJ5YTh0ZjVwbg=="
+          target="_blank"
+          ><img src="images/akar-icons--instagram-fill.svg" width="20px"
+        /></a>
+        <a href = "https://wa.me/message/6KKAW6G6RQEUO1" target=" _blank"><img src="images/akar-icons--whatsapp-fill.svg"  width="20px" alt="whatsapp icon"></a>
+      </nav>
+      <button
+        class="cart-trigger"
+        id="open-cart"
+        aria-label="Open shopping bag"
+      ><img src="images/boxicons--shopping-bag.svg" width="12px">
+        BAG <span id="cart-count">0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            We Represent Not Just Fashion But A Certain Outlook On Life
+          </p>
+          <h1>Love thy fate.<br /><em>Own your becoming.</em></h1>
+          <p class="hero-description">
+            Gothic pieces for the beautifully unapologetic. Wear what reminds
+            you that your life is yours.
+          </p>
+          <a class="button button-light" href="#shop"
+            >DISCOVER THE COLLECTION <span>↘</span></a
+          >
+        </div>
+        <div class="hero-mark" aria-hidden="true"><span></span><i>✳</i></div>
+        <div class="hero-side-note">
+          A STUDY IN SELF-DEVOTION · EST. AMOR FATI
+        </div>
+      </section>
+
+      <section class="manifesto" id="manifesto">
+        <p class="eyebrow">A NOTE FROM AMOR FATI</p>
+        <h2>
+          “Become who you are.<br /><span>Love the life that made you.</span>”
+        </h2>
+        <p>
+          <strong>Amor Fati</strong> means love of fate:
+          <strong>Amor fati</strong> does not say accept your lot(fate) as an
+          unchanging fact, It says that do not loathe yourself for and through
+          what fate pushes you through.
+        </p>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EXPLORE PERSONALITY THROUGH FASHION</p>
+            <h2>Pieces with a point of view</h2>
+          </div>
+          <p class="results-label" id="results-label">Loading collection…</p>
+        </div>
+        <div class="toolbar">
+          <label class="search-wrap"
+            ><span aria-hidden="true">⌕</span
+            ><input
+              id="search-input"
+              type="search"
+              placeholder="Search the collection"
+              aria-label="Search products"
+          /></label>
+          <label class="select-wrap"
+            ><span class="sr-only">Category</span
+            ><select id="category-filter">
+              <option value="all">All pieces</option>
+              <option value="bags">Bags</option>
+              <option value="clothing">Clothing</option>
+              <option value="accessories">Accessories</option>
+            </select></label
+          >
+          <label class="select-wrap"
+            ><span class="sr-only">Sort products</span
+            ><select id="sort-filter">
+              <option value="featured">Featured</option>
+              <option value="low-high">Price: low to high</option>
+              <option value="high-low">Price: high to low</option>
+              <option value="name">Name: A to Z</option>
+            </select></label
+          >
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>
+          No pieces match that search. Try another word or category.
+        </p>
+        <p class="api-note">
+          "My enemy said to me, 'Love your enemy.' And I obeyed him and loved
+          myself.".
+        </p>
+      </section>
+
+      <section class="closing-banner">
+        <p class="eyebrow">REMEMBER<span><img class="afwatermark" src="images/watermark.jpg.jpeg"></span></p>
+        <h2>Your Apparels can be a testament of your philosophy.</h2>
+        <a href="#shop">FIND YOUR PIECE ↗</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-mark" href="#top">AMOR <span class="fati">FATI</span></a>
+      <p>Love thy fate. Wear it without apology.</p>
+      <p>© <span id="year"></span> Amor Fati</p>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      aria-label="Shopping bag"
+      aria-modal="true"
+      role="dialog"
+      aria-hidden="true"
+    >
+      <div class="drawer-heading">
+        <div>
+          <p class="eyebrow">YOUR SELECTION</p>
+          <h2>Your bag <span id="drawer-count">(0)</span></h2>
+        </div>
+        <button
+          id="close-cart"
+          class="close-button"
+          aria-label="Close shopping bag"
+        >
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty">
+        <span>✳</span>
+        <p>Your bag is waiting for a little fate.</p>
+        <button class="text-button" id="continue-shopping">
+          CONTINUE SHOPPING ↗
+        </button>
+      </div>
+      <div class="cart-summary" id="cart-summary">
+        <div>
+          <span>Subtotal</span><strong id="cart-subtotal">$0.00</strong>
+        </div>
+        <p>Shipping and taxes are calculated at checkout.</p>
+        <button class="button checkout-button" id="checkout-button">
+          CONTINUE TO CHECKOUT <span>↗</span>
+        </button>
+        <p class="demo-note"> checkout is not connected.</p>
+      </div>
+    </aside>
+    <script src="script.js"></script>
+  </body>
+</html>
